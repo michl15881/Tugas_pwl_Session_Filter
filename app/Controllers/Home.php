@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Controllers;
+
+class Home extends BaseController
+{
+    public function index(): string
+    {
+        $data = [
+            'title'=>'Beranda',
+            'content'=>view('layout')
+        ];
+        return view('v_home', $data);
+    }
+}
